@@ -430,3 +430,443 @@ date,symbol,rank,top10,score,categoria,azionabile,price,fv,sconto,conf,sector,cm
 2026-12-24,VFC,429,False,0.0,EVITARE,False,17.83,21.02,15.17,Bassa,Consumer Cyclical,-0.332,20.1,RISK-ON,V.F. Corporation,0,0,False,False
 2026-12-24,GIS,430,False,0.0,EVITARE,False,30.93,33.72,8.28,Bassa,Consumer Defensive,-0.35,34.3,RISK-ON,"General Mills, Inc.",2,0,False,False
 2026-12-24,RBA,431,False,0.0,EVITARE,False,91.19,81.92,-11.31,Media,Industrials,-0.354,22.8,RISK-ON,"RB Global, Inc.",1,0,False,False
+2026-12-28,AMAT,1,True,71.5,BREVE/MEDIO,True,303.99,793.45,61.69,Media,Technology,0.188,58.8,RISK-ON,"Applied Materials, Inc.",3,0,True,True
+2026-12-28,CIEN,2,True,71.2,BREVE/MEDIO,True,266.31,592.77,55.07,Media,Technology,0.128,58.2,RISK-ON,Ciena Corporation,2,0,True,True
+2026-12-28,TTMI,3,True,70.6,PAC,True,68.48,266.75,74.33,Media,Technology,0.255,69.4,RISK-ON,"TTM Technologies, Inc.",1,0,False,True
+2026-12-28,VLO,4,True,69.0,CASSETTO,True,366.07,563.45,35.03,Media,Energy,0.308,20.4,RISK-ON,Valero Energy Corporation,2,0,False,True
+2026-12-28,AA,5,True,67.0,PAC,True,36.48,59.07,38.24,Alta,Basic Materials,0.101,56.6,RISK-ON,Alcoa Corporation,2,0,False,True
+2026-12-28,CMC,6,True,63.4,BREVE/MEDIO,True,60.61,112.36,46.06,Media,Industrials,0.135,27.9,RISK-ON,Commercial Metals Company,3,0,True,True
+2026-12-28,APTV,7,True,63.1,BREVE/MEDIO,True,37.73,127.78,70.47,Media,Consumer Cyclical,-0.094,57.6,RISK-ON,Aptiv PLC,2,0,True,True
+2026-12-28,LEA,8,True,62.6,BREVE/MEDIO,True,101.84,258.99,60.68,Media,Consumer Cyclical,0.127,31.2,RISK-ON,Lear Corporation,3,0,True,True
+2026-12-28,STLD,9,True,62.2,BREVE/MEDIO,True,225.33,320.28,29.65,Media,Basic Materials,0.109,21.6,RISK-ON,"Steel Dynamics, Inc.",2,0,True,True
+2026-12-28,DASH,10,True,59.0,PAC,True,175.22,246.84,29.02,Alta,Consumer Cyclical,0.156,26.6,RISK-ON,"DoorDash, Inc.",2,0,False,False
+2026-12-28,EEFT,11,False,70.4,ATTESA,False,71.01,182.24,61.04,Media,Technology,0.15,15.4,RISK-ON,"Euronet Worldwide, Inc.",3,0,False,True
+2026-12-28,SMTC,12,False,68.6,PAC,True,109.57,219.5,50.08,Media,Technology,0.16,45.8,RISK-ON,Semtech Corporation,2,0,False,True
+2026-12-28,LITE,13,False,67.0,PAC,True,633.54,1285.18,50.7,Media,Technology,0.262,44.6,RISK-ON,Lumentum Holdings Inc.,2,0,False,True
+2026-12-28,FORM,14,False,65.7,PAC,True,74.07,135.2,45.21,Media,Technology,0.221,53.8,RISK-ON,"FormFactor, Inc.",1,0,False,False
+2026-12-28,MTSI,15,False,65.2,PAC,True,239.69,369.3,35.1,Media,Technology,0.29,42.8,RISK-ON,MACOM Technology Solutions Hold,2,0,False,False
+2026-12-28,MRVL,16,False,64.6,PAC,True,161.91,276.91,41.53,Media,Technology,0.299,50.9,RISK-ON,"Marvell Technology, Inc.",2,0,False,True
+2026-12-28,CXT,17,False,63.2,ATTESA,False,53.34,74.82,28.71,Alta,Industrials,-0.07,15.8,RISK-ON,"Crane NXT, Co.",1,0,True,True
+2026-12-28,FN,18,False,63.1,PAC,True,348.72,768.03,54.6,Media,Technology,0.22,53.4,RISK-ON,Fabrinet,2,0,False,False
+2026-12-28,AKAM,19,False,62.2,CASSETTO,True,117.29,220.94,46.91,Media,Technology,0.209,29.1,RISK-ON,"Akamai Technologies, Inc.",1,0,False,True
+2026-12-28,ORCL,20,False,61.8,BREVE/MEDIO,True,117.71,347.79,66.15,Media,Technology,0.095,52.6,RISK-ON,Oracle Corporation,3,0,True,True
+2026-12-28,CGNX,21,False,61.8,PAC,True,49.18,64.16,23.34,Media,Technology,0.132,32.3,RISK-ON,Cognex Corporation,1,0,False,True
+2026-12-28,MAT,22,False,61.2,ATTESA,False,14.35,22.85,37.21,Alta,Consumer Cyclical,0.051,36.2,RISK-ON,"Mattel, Inc.",3,0,True,True
+2026-12-28,AYI,23,False,61.1,ATTESA,False,316.64,370.17,14.46,Alta,Industrials,0.023,16.5,RISK-ON,Acuity Inc.,1,0,True,True
+2026-12-28,ENS,24,False,61.0,ATTESA,False,129.84,244.83,46.97,Media,Industrials,0.033,46.6,RISK-ON,EnerSys,2,0,False,False
+2026-12-28,NTNX,25,False,60.8,PAC,True,50.19,59.09,15.06,Alta,Technology,0.132,33.9,RISK-ON,"Nutanix, Inc.",1,0,False,True
+2026-12-28,MLI,26,False,60.1,ATTESA,False,52.87,79.05,33.12,Media,Industrials,-0.019,25.2,RISK-ON,"Mueller Industries, Inc.",1,0,False,True
+2026-12-28,RMBS,27,False,60.1,PAC,True,95.01,124.72,23.82,Bassa,Technology,0.173,45.4,RISK-ON,"Rambus, Inc.",1,0,False,True
+2026-12-28,WDC,28,False,59.5,PAC,True,358.47,569.5,37.06,Bassa,Technology,0.292,55.1,RISK-ON,Western Digital Corporation,1,0,False,False
+2026-12-28,AVGO,29,False,59.5,CASSETTO,True,404.12,502.07,19.51,Bassa,Technology,0.206,17.9,RISK-ON,Broadcom Inc.,1,0,False,True
+2026-12-28,STX,30,False,59.3,PAC,True,606.51,957.96,36.69,Bassa,Technology,0.331,46.9,RISK-ON,Seagate Technology Holdings PLC,1,0,False,False
+2026-12-28,MCHP,31,False,59.3,PAC,True,68.04,84.48,19.46,Bassa,Technology,0.276,34.5,RISK-ON,Microchip Technology Incorporat,1,0,False,True
+2026-12-28,HPE,32,False,58.7,CASSETTO,True,49.92,63.81,21.77,Bassa,Technology,0.215,31.9,RISK-ON,Hewlett Packard Enterprise Comp,1,0,False,True
+2026-12-28,FLEX,33,False,58.5,PAC,True,85.35,142.45,40.09,Bassa,Technology,0.277,48.8,RISK-ON,Flex Ltd.,1,0,False,True
+2026-12-28,TXT,34,False,58.4,BREVE/MEDIO,True,82.36,100.87,18.35,Media,Industrials,0.222,18.8,RISK-ON,Textron Inc.,2,0,True,True
+2026-12-28,GLW,35,False,58.3,PAC,True,107.07,145.62,26.47,Media,Technology,0.271,60.4,RISK-ON,Corning Incorporated,1,0,False,False
+2026-12-28,RDDT,36,False,58.2,PAC,True,112.08,138.92,19.32,Bassa,Communication Services,0.264,57.5,RISK-ON,"Reddit, Inc.",1,0,False,True
+2026-12-28,INTU,37,False,58.1,BREVE/MEDIO,True,279.92,437.72,36.05,Bassa,Technology,0.008,58.2,RISK-ON,Intuit Inc.,2,0,True,True
+2026-12-28,LHX,38,False,58.1,PAC,True,273.31,307.28,11.06,Alta,Industrials,0.137,26.7,RISK-ON,"L3Harris Technologies, Inc.",1,0,False,True
+2026-12-28,DINO,39,False,58.0,ATTESA,False,88.66,163.55,45.79,Bassa,Energy,-0.067,31.1,RISK-ON,HF Sinclair Corporation,0,0,False,True
+2026-12-28,AMD,40,False,57.9,CASSETTO,True,484.13,564.89,14.3,Media,Technology,0.228,26.5,RISK-ON,"Advanced Micro Devices, Inc.",1,0,False,True
+2026-12-28,BKR,41,False,57.6,PAC,True,48.69,68.35,28.76,Media,Energy,0.054,30.0,RISK-ON,Baker Hughes Company,1,0,False,True
+2026-12-28,ECHO,42,False,57.4,PAC,True,99.92,291.78,65.75,Media,Communication Services,0.213,32.1,RISK-ON,EchoStar Corporation,1,0,False,True
+2026-12-28,LRCX,43,False,57.3,BREVE/MEDIO,True,185.93,327.23,43.18,Bassa,Technology,0.241,57.5,RISK-ON,Lam Research Corporation,2,0,True,False
+2026-12-28,CORT,44,False,56.8,ATTESA,False,79.39,142.6,44.33,Bassa,Healthcare,-0.004,37.2,RISK-ON,Corcept Therapeutics Incorporat,0,0,False,True
+2026-12-28,JEF,45,False,56.7,ATTESA,False,41.16,53.96,23.72,Media,Financial Services,0.05,36.2,RISK-ON,Jefferies Financial Group Inc.,0,0,False,True
+2026-12-28,NTAP,46,False,56.6,BREVE/MEDIO,True,200.73,205.8,2.46,Bassa,Technology,0.092,16.7,RISK-ON,"NetApp, Inc.",2,0,True,True
+2026-12-28,CHRD,47,False,56.4,ATTESA,False,126.82,230.49,44.98,Media,Energy,-0.077,20.0,RISK-ON,Chord Energy Corporation,1,0,False,True
+2026-12-28,DELL,48,False,56.3,PAC,True,357.63,474.65,24.65,Bassa,Technology,0.198,39.9,RISK-ON,Dell Technologies Inc.,1,0,False,True
+2026-12-28,WFRD,49,False,56.3,ATTESA,False,85.3,111.58,23.55,Media,Energy,-0.02,24.1,RISK-ON,Weatherford International Corp,0,0,False,True
+2026-12-28,SNX,50,False,56.2,CASSETTO,True,244.56,794.43,69.22,Media,Technology,0.158,18.0,RISK-ON,TD SYNNEX Corporation,2,0,False,True
+2026-12-28,PODD,51,False,56.2,ATTESA,False,143.86,233.1,38.28,Media,Healthcare,-0.005,52.0,RISK-ON,Insulet Corporation,1,0,False,True
+2026-12-28,CRUS,52,False,56.2,PAC,True,109.14,171.97,36.54,Media,Technology,0.089,39.5,RISK-ON,"Cirrus Logic, Inc.",2,0,False,True
+2026-12-28,NEM,53,False,55.9,PAC,True,107.98,131.99,18.19,Alta,Basic Materials,0.054,19.8,RISK-ON,Newmont Corporation,1,0,False,True
+2026-12-28,CF,54,False,55.8,ATTESA,False,111.56,156.61,28.77,Alta,Basic Materials,-0.124,20.9,RISK-ON,"CF Industries Holdings, Inc.",0,0,False,True
+2026-12-28,VST,55,False,55.5,CASSETTO,True,147.99,157.35,5.95,Bassa,Utilities,0.214,18.5,RISK-ON,Vistra Corp.,1,0,False,True
+2026-12-28,KEYS,56,False,55.3,PAC,True,307.32,382.67,19.69,Bassa,Technology,0.219,21.2,RISK-ON,Keysight Technologies Inc.,0,0,False,True
+2026-12-28,ALGM,57,False,55.2,PAC,True,33.37,47.0,29.0,Media,Technology,0.258,53.5,RISK-ON,"Allegro MicroSystems, Inc.",1,0,False,False
+2026-12-28,SFM,58,False,55.1,ATTESA,False,49.36,66.45,25.72,Alta,Consumer Defensive,-0.008,48.0,RISK-ON,"Sprouts Farmers Market, Inc.",1,0,True,True
+2026-12-28,ONTO,59,False,55.0,ATTESA,False,175.0,319.0,45.14,Bassa,Technology,0.188,54.7,RISK-ON,Onto Innovation Inc.,1,0,True,True
+2026-12-28,LULU,60,False,54.7,BREVE/MEDIO,True,99.08,135.14,26.68,Media,Consumer Cyclical,0.008,54.4,RISK-ON,lululemon athletica inc.,1,0,True,True
+2026-12-28,DAR,61,False,54.4,ATTESA,False,48.71,79.0,38.34,Bassa,Consumer Defensive,0.183,30.4,RISK-ON,Darling Ingredients Inc.,2,0,True,True
+2026-12-28,AEIS,62,False,54.2,PAC,True,220.1,304.78,27.78,Media,Industrials,0.162,44.6,RISK-ON,"Advanced Energy Industries, Inc",1,0,False,False
+2026-12-28,ALLY,63,False,53.9,ATTESA,False,38.36,71.87,46.63,Media,Financial Services,-0.054,17.6,RISK-ON,Ally Financial Inc.,1,0,False,True
+2026-12-28,PEGA,64,False,53.6,ATTESA,False,28.51,50.72,43.79,Media,Technology,-0.16,54.4,RISK-ON,Pegasystems Inc.,1,0,False,True
+2026-12-28,ST,65,False,53.6,ATTESA,False,37.87,61.37,38.29,Bassa,Technology,0.029,29.3,RISK-ON,Sensata Technologies Holding pl,0,0,False,True
+2026-12-28,OXY,66,False,53.5,ATTESA,False,53.06,69.54,23.69,Alta,Energy,-0.061,20.2,RISK-ON,Occidental Petroleum Corporatio,0,0,False,True
+2026-12-28,KEX,67,False,53.4,ATTESA,False,127.94,145.3,11.95,Media,Industrials,0.04,18.9,RISK-ON,Kirby Corporation,0,0,False,True
+2026-12-28,MPC,68,False,53.3,CASSETTO,True,365.38,561.71,34.95,Bassa,Energy,0.125,25.8,RISK-ON,Marathon Petroleum Corporation,0,0,False,False
+2026-12-28,BMY,69,False,53.3,BREVE/MEDIO,True,56.93,64.12,11.22,Bassa,Healthcare,0.146,16.2,RISK-ON,Bristol-Myers Squibb Company,2,0,True,True
+2026-12-28,PBF,70,False,53.2,CASSETTO,True,61.25,161.41,62.05,Bassa,Energy,0.075,33.4,RISK-ON,PBF Energy Inc.,0,0,False,True
+2026-12-28,NVDA,71,False,53.2,PAC,True,141.85,233.39,39.22,Bassa,Technology,0.145,41.6,RISK-ON,NVIDIA Corporation,1,0,False,True
+2026-12-28,GNTX,72,False,53.1,ATTESA,False,20.1,26.79,24.98,Alta,Consumer Cyclical,-0.106,23.3,RISK-ON,Gentex Corporation,0,0,False,True
+2026-12-28,ADI,73,False,53.1,PAC,True,362.43,441.66,17.94,Bassa,Technology,0.116,18.2,RISK-ON,"Analog Devices, Inc.",1,0,False,True
+2026-12-28,DT,74,False,53.1,ATTESA,False,53.09,61.37,13.49,Media,Technology,0.085,19.9,RISK-ON,"Dynatrace, Inc.",2,0,True,True
+2026-12-28,OLED,75,False,53.0,ATTESA,False,76.81,100.46,23.54,Media,Technology,0.021,41.5,RISK-ON,Universal Display Corporation,0,0,False,True
+2026-12-28,GMED,76,False,53.0,CASSETTO,True,80.54,93.29,13.66,Bassa,Healthcare,0.143,20.6,RISK-ON,"Globus Medical, Inc.",1,0,False,True
+2026-12-28,NXT,77,False,52.9,PAC,True,77.11,120.6,36.06,Bassa,Technology,0.08,52.7,RISK-ON,Nextpower Inc.,0,0,False,True
+2026-12-28,MSFT,78,False,52.8,ATTESA,False,463.73,640.82,27.64,Media,Technology,-0.081,16.9,RISK-ON,Microsoft Corporation,0,0,False,True
+2026-12-28,COHR,79,False,52.4,PAC,True,252.0,505.22,50.12,Media,Technology,0.142,42.7,RISK-ON,Coherent Corp.,2,0,False,False
+2026-12-28,KLAC,80,False,52.2,PAC,True,141.76,206.81,31.45,Bassa,Technology,0.123,53.8,RISK-ON,KLA Corporation,1,0,False,True
+2026-12-28,UHS,81,False,52.2,ATTESA,False,198.41,246.36,19.46,Bassa,Healthcare,0.011,18.3,RISK-ON,"Universal Health Services, Inc.",0,0,False,True
+2026-12-28,NFLX,82,False,52.1,PAC,True,64.6,83.24,22.39,Media,Communication Services,0.138,40.7,RISK-ON,"Netflix, Inc.",1,0,False,True
+2026-12-28,FTI,83,False,52.1,ATTESA,False,62.16,63.63,2.31,Media,Energy,0.029,22.9,RISK-ON,TechnipFMC plc,0,0,False,True
+2026-12-28,TPL,84,False,51.6,ATTESA,False,282.13,804.32,64.92,Bassa,Energy,-0.068,48.1,RISK-ON,Texas Pacific Land Corporation,2,0,False,True
+2026-12-28,MKSI,85,False,51.6,PAC,True,190.71,330.21,42.25,Bassa,Technology,0.085,57.3,RISK-ON,MKS Inc.,1,0,False,False
+2026-12-28,BWXT,86,False,51.5,PAC,True,140.67,88.63,-58.72,Bassa,Industrials,0.281,41.5,RISK-ON,"BWX Technologies, Inc.",0,0,False,True
+2026-12-28,LVS,87,False,51.4,BREVE/MEDIO,True,36.73,58.48,37.19,Media,Consumer Cyclical,-0.004,43.0,RISK-ON,Las Vegas Sands Corp.,2,0,True,False
+2026-12-28,CHWY,88,False,51.4,ATTESA,False,26.18,39.69,34.03,Media,Consumer Cyclical,-0.038,24.9,RISK-ON,"Chewy, Inc.",1,0,False,True
+2026-12-28,AN,89,False,51.3,ATTESA,False,179.0,253.17,29.3,Alta,Consumer Cyclical,0.053,24.1,RISK-ON,"AutoNation, Inc.",3,0,True,True
+2026-12-28,OC,90,False,51.3,CASSETTO,True,130.92,143.81,8.96,Alta,Industrials,0.104,17.5,RISK-ON,Owens Corning Inc,1,0,False,True
+2026-12-28,SPXC,91,False,51.2,PAC,True,157.6,167.32,5.81,Bassa,Industrials,0.07,37.2,RISK-ON,"SPX Technologies, Inc.",0,0,False,True
+2026-12-28,VMI,92,False,51.1,ATTESA,False,415.28,447.25,7.15,Media,Industrials,0.015,28.8,RISK-ON,"Valmont Industries, Inc.",0,0,False,True
+2026-12-28,CW,93,False,51.1,PAC,True,507.88,298.1,-70.37,Bassa,Industrials,0.189,37.1,RISK-ON,Curtiss-Wright Corporation,0,0,False,True
+2026-12-28,SNPS,94,False,50.7,PAC,True,420.43,595.07,29.35,Media,Technology,0.057,22.1,RISK-ON,"Synopsys, Inc.",0,0,False,True
+2026-12-28,CRS,95,False,50.6,PAC,True,326.88,271.63,-20.34,Media,Industrials,0.137,47.7,RISK-ON,Carpenter Technology Corporatio,1,0,False,False
+2026-12-28,TER,96,False,50.3,PAC,True,228.06,376.81,39.48,Bassa,Technology,0.079,53.2,RISK-ON,"Teradyne, Inc.",1,0,False,False
+2026-12-28,CMI,97,False,50.2,ATTESA,False,453.15,571.26,20.68,Media,Industrials,-0.116,38.0,RISK-ON,Cummins Inc.,0,0,False,True
+2026-12-28,CDNS,98,False,50.2,BREVE/MEDIO,True,278.42,315.48,11.75,Bassa,Technology,-0.072,33.2,RISK-ON,"Cadence Design Systems, Inc.",2,0,True,True
+2026-12-28,F,99,False,50.0,PAC,True,12.55,33.58,62.63,Media,Consumer Cyclical,0.124,27.8,RISK-ON,Ford Motor Company,2,0,False,True
+2026-12-28,JBL,100,False,49.8,PAC,True,297.9,401.22,25.75,Bassa,Technology,0.202,30.5,RISK-ON,Jabil Inc.,0,0,False,True
+2026-12-28,FIX,101,False,49.8,ATTESA,False,1186.03,1144.32,-3.65,Media,Industrials,0.049,42.7,RISK-ON,"Comfort Systems USA, Inc.",0,0,False,True
+2026-12-28,RBC,102,False,49.8,PAC,True,541.17,292.74,-84.86,Bassa,Industrials,0.151,18.9,RISK-ON,RBC Bearings Incorporated,1,0,False,True
+2026-12-28,DOCS,103,False,49.6,CASSETTO,True,30.04,38.18,21.33,Media,Healthcare,0.176,35.7,RISK-ON,"Doximity, Inc.",0,0,False,True
+2026-12-28,SMCI,104,False,49.5,ATTESA,False,26.73,43.07,37.93,Bassa,Technology,0.16,48.0,RISK-ON,"Super Micro Computer, Inc.",2,0,True,True
+2026-12-28,C,105,False,49.5,ATTESA,False,112.05,147.6,24.09,Alta,Financial Services,-0.001,23.5,RISK-ON,"Citigroup, Inc.",0,0,False,False
+2026-12-28,LFUS,106,False,49.3,PAC,True,396.7,477.0,16.83,Bassa,Technology,0.198,20.4,RISK-ON,"Littelfuse, Inc.",1,0,False,True
+2026-12-28,NXPI,107,False,49.2,CASSETTO,True,271.95,301.21,9.71,Bassa,Technology,0.06,19.0,RISK-ON,NXP Semiconductors N.V.,1,0,False,True
+2026-12-28,DY,108,False,49.1,ATTESA,False,176.66,291.64,39.42,Bassa,Industrials,0.158,68.8,RISK-ON,"Dycom Industries, Inc.",1,0,True,False
+2026-12-28,BKNG,109,False,48.6,ATTESA,False,151.58,213.43,28.98,Bassa,Consumer Cyclical,-0.025,30.6,RISK-ON,Booking Holdings Inc. Common St,1,0,False,True
+2026-12-28,EME,110,False,48.5,PAC,True,692.28,698.07,0.83,Media,Industrials,0.192,27.2,RISK-ON,"EMCOR Group, Inc.",1,0,False,True
+2026-12-28,IVZ,111,False,48.4,ATTESA,False,28.1,38.69,27.36,Media,Financial Services,0.024,15.9,RISK-ON,Invesco Ltd,0,0,False,True
+2026-12-28,MPWR,112,False,48.4,CASSETTO,True,1444.68,1492.75,3.22,Media,Technology,0.247,15.5,RISK-ON,"Monolithic Power Systems, Inc.",1,0,False,False
+2026-12-28,LDOS,113,False,48.4,ATTESA,False,138.5,141.74,2.29,Alta,Technology,-0.009,31.6,RISK-ON,"Leidos Holdings, Inc.",0,0,False,True
+2026-12-28,OVV,114,False,48.3,ATTESA,False,58.25,81.25,28.31,Media,Energy,-0.213,20.4,RISK-ON,Ovintiv Inc. (DE),0,0,False,True
+2026-12-28,VRT,115,False,48.3,PAC,True,187.58,167.86,-11.75,Bassa,Industrials,0.08,50.6,RISK-ON,"Vertiv Holdings, LLC",1,0,False,True
+2026-12-28,NOW,116,False,48.2,BREVE/MEDIO,True,79.62,147.78,46.12,Media,Technology,-0.078,50.1,RISK-ON,"ServiceNow, Inc.",2,0,True,False
+2026-12-28,TKR,117,False,48.1,ATTESA,False,110.73,125.92,12.06,Alta,Industrials,0.011,23.9,RISK-ON,Timken Company (The),0,0,False,True
+2026-12-28,HXL,118,False,48.1,PAC,True,80.59,52.64,-53.11,Bassa,Industrials,0.143,27.6,RISK-ON,Hexcel Corporation,1,0,False,True
+2026-12-28,EXPE,119,False,47.9,ATTESA,False,233.35,345.94,32.55,Bassa,Consumer Cyclical,0.025,31.5,RISK-ON,"Expedia Group, Inc.",2,0,True,True
+2026-12-28,STWD,120,False,47.9,BREVE/MEDIO,True,11.34,16.43,30.97,Bassa,Real Estate,-0.026,34.7,RISK-ON,"STARWOOD PROPERTY TRUST, INC. S",1,0,True,True
+2026-12-28,AMP,121,False,47.9,ATTESA,False,482.46,617.15,21.82,Media,Financial Services,-0.153,15.4,RISK-ON,"Ameriprise Financial, Inc.",0,0,False,True
+2026-12-28,FCX,122,False,47.9,PAC,True,51.47,52.85,2.61,Bassa,Basic Materials,0.088,35.7,RISK-ON,"Freeport-McMoRan, Inc.",1,0,False,True
+2026-12-28,ALB,123,False,47.8,ATTESA,False,82.61,123.84,33.29,Media,Basic Materials,-0.049,62.2,RISK-ON,Albemarle Corporation,1,0,False,False
+2026-12-28,ULS,124,False,47.7,PAC,True,81.44,96.45,15.56,Media,Industrials,0.089,23.9,RISK-ON,UL Solutions Inc.,1,0,False,True
+2026-12-28,GEV,125,False,47.6,PAC,True,816.09,1097.46,25.64,Bassa,Industrials,0.156,31.7,RISK-ON,GE Vernova Inc.,1,0,False,True
+2026-12-28,HLNE,126,False,47.6,ATTESA,False,76.5,90.2,15.19,Media,Financial Services,-0.126,49.5,RISK-ON,Hamilton Lane Incorporated,0,0,False,True
+2026-12-28,ETN,127,False,47.6,PAC,True,336.07,278.12,-20.84,Bassa,Industrials,0.073,29.5,RISK-ON,"Eaton Corporation, PLC",1,0,False,True
+2026-12-28,HALO,128,False,47.5,CASSETTO,True,102.36,120.11,14.78,Bassa,Healthcare,0.114,23.6,RISK-ON,"Halozyme Therapeutics, Inc.",0,0,False,False
+2026-12-28,MTDR,129,False,47.3,ATTESA,False,45.62,106.59,57.2,Media,Energy,-0.184,30.1,RISK-ON,Matador Resources Company,1,0,False,True
+2026-12-28,UAL,130,False,47.3,PAC,True,108.1,211.47,48.88,Media,Industrials,0.139,22.1,RISK-ON,"United Airlines Holdings, Inc.",3,0,False,True
+2026-12-28,WDAY,131,False,47.3,ATTESA,False,166.35,274.52,39.4,Bassa,Technology,0.029,26.9,RISK-ON,"Workday, Inc.",0,0,False,False
+2026-12-28,SAIA,132,False,47.2,PAC,True,325.55,243.34,-33.79,Bassa,Industrials,0.1,34.2,RISK-ON,"Saia, Inc.",1,0,False,True
+2026-12-28,NWSA,133,False,47.1,ATTESA,False,26.8,36.37,26.31,Alta,Communication Services,-0.187,15.1,RISK-ON,News Corporation,0,0,False,True
+2026-12-28,CTSH,134,False,47.0,ATTESA,False,61.06,77.52,21.23,Alta,Technology,-0.104,28.2,RISK-ON,Cognizant Technology Solutions ,0,0,False,True
+2026-12-28,IR,135,False,47.0,ATTESA,False,85.31,67.07,-27.2,Media,Industrials,0.016,15.4,RISK-ON,Ingersoll Rand Inc.,0,0,False,True
+2026-12-28,VICR,136,False,46.9,ATTESA,False,129.56,194.24,33.3,Bassa,Technology,-0.022,66.1,RISK-ON,Vicor Corporation,0,0,False,False
+2026-12-28,ISRG,137,False,46.8,CASSETTO,True,436.4,399.23,-9.31,Bassa,Healthcare,0.062,27.7,RISK-ON,"Intuitive Surgical, Inc.",1,0,False,True
+2026-12-28,CELH,138,False,46.8,ATTESA,False,33.05,29.98,-10.25,Media,Consumer Defensive,-0.014,44.3,RISK-ON,"Celsius Holdings, Inc.",1,0,False,True
+2026-12-28,IDCC,139,False,46.8,BREVE/MEDIO,True,265.22,125.97,-110.54,Bassa,Technology,-0.103,31.2,RISK-ON,"InterDigital, Inc.",2,0,True,True
+2026-12-28,MTG,140,False,46.7,ATTESA,False,26.63,37.14,28.3,Alta,Financial Services,-0.261,15.5,RISK-ON,MGIC Investment Corporation,0,0,False,True
+2026-12-28,LOPE,141,False,46.5,EVITARE,False,111.47,198.66,43.89,Media,Consumer Defensive,-0.093,38.8,RISK-ON,"Grand Canyon Education, Inc.",3,0,True,True
+2026-12-28,HWM,142,False,46.5,CASSETTO,True,249.42,113.25,-120.23,Bassa,Industrials,0.161,19.4,RISK-ON,Howmet Aerospace Inc.,1,0,False,False
+2026-12-28,EAT,143,False,46.3,ATTESA,False,216.7,262.68,17.5,Bassa,Consumer Cyclical,0.118,15.0,RISK-ON,"Brinker International, Inc.",3,0,True,True
+2026-12-28,HAL,144,False,46.2,ATTESA,False,31.17,32.91,5.27,Alta,Energy,-0.126,27.5,RISK-ON,Halliburton Company,0,0,False,True
+2026-12-28,SYF,145,False,45.7,ATTESA,False,63.78,125.71,49.27,Media,Financial Services,-0.224,26.9,RISK-ON,Synchrony Financial,1,0,False,True
+2026-12-28,GOOG,146,False,45.7,BREVE/MEDIO,True,285.76,262.93,-8.68,Media,Communication Services,0.143,29.2,RISK-ON,Alphabet Inc.,2,0,True,True
+2026-12-28,NOC,147,False,45.7,CASSETTO,True,580.26,508.81,-14.04,Media,Industrials,0.107,24.0,RISK-ON,Northrop Grumman Corporation,0,0,False,True
+2026-12-28,MOG-A,148,False,45.7,ATTESA,False,340.21,256.06,-32.86,Media,Industrials,-0.031,24.1,RISK-ON,Moog Inc.,1,0,False,True
+2026-12-28,CI,149,False,45.6,ATTESA,False,265.45,517.97,48.75,Media,Healthcare,-0.209,16.1,RISK-ON,The Cigna Group,1,0,False,True
+2026-12-28,NCLH,150,False,45.5,CASSETTO,True,17.9,25.47,29.71,Media,Consumer Cyclical,0.08,28.8,RISK-ON,Norwegian Cruise Line Holdings ,1,0,False,False
+2026-12-28,FAF,151,False,45.5,ATTESA,False,59.8,80.38,25.6,Alta,Financial Services,-0.303,23.7,RISK-ON,First American Corporation (New,1,0,False,False
+2026-12-28,CEG,152,False,45.5,CASSETTO,True,275.06,214.09,-28.48,Media,Utilities,0.161,26.9,RISK-ON,Constellation Energy Corporatio,0,0,False,True
+2026-12-28,LII,153,False,45.4,PAC,True,356.07,377.08,5.57,Media,Industrials,0.058,39.1,RISK-ON,"Lennox International, Inc.",1,0,False,True
+2026-12-28,TT,154,False,45.4,ACCUMULO,True,393.79,301.22,-30.73,Media,Industrials,0.04,21.8,RISK-ON,Trane Technologies plc,1,0,False,False
+2026-12-28,ON,155,False,45.3,PAC,True,69.19,93.48,25.98,Bassa,Technology,0.138,48.7,RISK-ON,ON Semiconductor Corporation,1,0,False,True
+2026-12-28,VNOM,156,False,45.2,ATTESA,False,39.92,53.45,25.31,Media,Energy,-0.239,18.5,RISK-ON,"Viper Energy, Inc.",0,0,False,True
+2026-12-28,BAC,157,False,45.2,BREVE/MEDIO,True,47.23,61.2,22.82,Alta,Financial Services,-0.078,26.7,RISK-ON,Bank of America Corporation,1,0,True,True
+2026-12-28,MTZ,158,False,45.0,PAC,True,193.76,209.91,7.69,Media,Industrials,0.085,56.1,RISK-ON,"MasTec, Inc.",0,0,False,True
+2026-12-28,NVT,159,False,45.0,ATTESA,False,121.02,119.69,-1.11,Bassa,Industrials,-0.058,34.3,RISK-ON,nVent Electric plc,0,0,False,True
+2026-12-28,GOOGL,160,False,44.9,BREVE/MEDIO,True,290.16,262.93,-10.36,Media,Communication Services,0.146,28.8,RISK-ON,Alphabet Inc.,2,0,True,False
+2026-12-28,MP,161,False,44.7,BREVE/MEDIO,True,42.09,62.94,33.12,Bassa,Basic Materials,-0.017,45.2,RISK-ON,MP Materials Corp.,2,0,True,True
+2026-12-28,CTVA,162,False,44.7,ATTESA,False,7.75,11.17,30.59,Media,Basic Materials,-0.1,46.7,RISK-ON,"Corteva, Inc.",2,0,False,False
+2026-12-28,ENTG,163,False,44.7,CASSETTO,True,147.53,181.3,18.62,Media,Technology,0.252,21.0,RISK-ON,"Entegris, Inc.",1,0,False,False
+2026-12-28,PRI,164,False,44.7,ATTESA,False,262.53,317.17,17.23,Alta,Financial Services,-0.067,19.1,RISK-ON,"Primerica, Inc.",1,0,False,True
+2026-12-28,MUR,165,False,44.6,ATTESA,False,29.79,37.95,21.5,Media,Energy,-0.109,33.2,RISK-ON,Murphy Oil Corporation,0,0,False,True
+2026-12-28,WCC,166,False,44.6,PAC,True,321.69,377.01,14.67,Media,Industrials,0.076,17.1,RISK-ON,"WESCO International, Inc.",1,0,False,True
+2026-12-28,CAT,167,False,44.6,ATTESA,False,586.31,547.23,-7.14,Media,Industrials,-0.061,45.1,RISK-ON,"Caterpillar, Inc.",0,0,False,True
+2026-12-28,AAON,168,False,44.6,PAC,True,86.07,66.61,-29.21,Bassa,Industrials,0.136,42.6,RISK-ON,"AAON, Inc.",1,0,False,True
+2026-12-28,GL,169,False,44.5,ATTESA,False,142.92,191.43,25.34,Alta,Financial Services,-0.303,25.2,RISK-ON,Globe Life Inc.,1,0,False,False
+2026-12-28,MU,170,False,44.4,PAC,True,746.26,697.65,-6.97,Bassa,Technology,0.179,40.5,RISK-ON,"Micron Technology, Inc.",1,0,False,False
+2026-12-28,ODFL,171,False,44.4,ATTESA,False,172.61,115.21,-49.82,Bassa,Industrials,0.019,31.3,RISK-ON,"Old Dominion Freight Line, Inc.",0,0,False,True
+2026-12-28,LYB,172,False,44.2,ATTESA,False,47.48,81.83,41.98,Alta,Basic Materials,-0.25,41.6,RISK-ON,LyondellBasell Industries NV,1,0,False,False
+2026-12-28,BWA,173,False,44.2,ATTESA,False,49.82,82.84,39.86,Bassa,Consumer Cyclical,0.038,36.4,RISK-ON,BorgWarner Inc.,0,0,False,True
+2026-12-28,CNX,174,False,44.2,ATTESA,False,33.62,37.15,9.51,Media,Energy,-0.106,22.9,RISK-ON,CNX Resources Corporation,0,0,False,True
+2026-12-28,ARW,175,False,44.0,PAC,True,175.41,180.41,2.77,Bassa,Technology,0.208,29.7,RISK-ON,"Arrow Electronics, Inc.",1,0,False,True
+2026-12-28,SGI,176,False,43.9,ATTESA,False,58.54,112.63,48.03,Media,Consumer Cyclical,-0.189,40.0,RISK-ON,Somnigroup International Inc.,2,0,False,False
+2026-12-28,APA,177,False,43.9,ATTESA,False,42.4,62.23,31.86,Bassa,Energy,-0.17,19.9,RISK-ON,APA Corporation,0,0,False,True
+2026-12-28,CHTR,178,False,43.8,CASSETTO,True,185.51,470.49,60.57,Media,Communication Services,0.169,27.0,RISK-ON,"Charter Communications, Inc.",2,0,False,True
+2026-12-28,ILMN,179,False,43.8,ATTESA,False,234.18,94.69,-147.32,Bassa,Healthcare,-0.041,24.3,RISK-ON,"Illumina, Inc.",0,0,False,True
+2026-12-28,CNM,180,False,43.7,ATTESA,False,38.08,52.15,26.99,Alta,Industrials,-0.212,36.2,RISK-ON,"Core & Main, Inc.",1,0,False,False
+2026-12-28,OSK,181,False,43.7,ATTESA,False,141.5,162.61,12.98,Alta,Industrials,-0.087,20.4,RISK-ON,Oshkosh Corporation (Holding Co,0,0,False,True
+2026-12-28,SNA,182,False,43.7,ATTESA,False,353.64,353.86,0.06,Alta,Industrials,-0.205,15.2,RISK-ON,Snap-On Incorporated,0,0,False,True
+2026-12-28,FIS,183,False,43.5,ATTESA,False,25.16,74.9,66.41,Media,Technology,-0.214,61.3,RISK-ON,Fidelity National Information S,1,0,False,True
+2026-12-28,EIX,184,False,43.3,ATTESA,False,64.98,103.9,37.46,Media,Utilities,-0.109,19.1,RISK-ON,Edison International,2,0,False,True
+2026-12-28,ROK,185,False,43.3,ATTESA,False,404.94,284.23,-42.47,Bassa,Industrials,0.007,18.0,RISK-ON,"Rockwell Automation, Inc.",0,0,False,True
+2026-12-28,FOUR,186,False,43.1,ATTESA,False,42.28,99.8,57.63,Media,Technology,0.007,38.3,RISK-ON,"Shift4 Payments, Inc.",1,0,False,True
+2026-12-28,EFX,187,False,43.1,ATTESA,False,174.32,159.33,-9.41,Media,Industrials,-0.122,22.8,RISK-ON,"Equifax, Inc.",1,0,True,True
+2026-12-28,HUBB,188,False,43.1,PAC,True,447.48,392.06,-14.14,Bassa,Industrials,0.183,20.1,RISK-ON,Hubbell Inc,1,0,False,True
+2026-12-28,APP,189,False,42.9,CASSETTO,True,499.06,491.28,-1.58,Bassa,Communication Services,0.101,29.3,RISK-ON,Applovin Corporation,1,0,False,True
+2026-12-28,BE,190,False,42.9,PAC,True,214.14,91.54,-133.93,Bassa,Industrials,0.226,39.0,RISK-ON,Bloom Energy Corporation,1,0,False,True
+2026-12-28,AVT,191,False,42.7,ATTESA,False,76.49,,,N/D,Technology,0.115,29.3,RISK-ON,"Avnet, Inc.",2,0,True,True
+2026-12-28,CASY,192,False,42.5,CASSETTO,True,775.77,311.47,-149.07,Bassa,Consumer Cyclical,0.148,16.2,RISK-ON,"Caseys General Stores, Inc.",0,0,False,True
+2026-12-28,VIAV,193,False,42.4,PAC,True,32.94,56.0,41.18,Bassa,Technology,0.149,45.5,RISK-ON,Viavi Solutions Inc.,0,0,False,True
+2026-12-28,GS,194,False,42.2,ATTESA,False,817.37,889.11,8.07,Media,Financial Services,0.015,28.4,RISK-ON,"Goldman Sachs Group, Inc. (The)",0,0,False,True
+2026-12-28,XPO,195,False,42.1,PAC,True,195.44,116.81,-67.32,Bassa,Industrials,0.152,15.8,RISK-ON,"XPO, Inc.",1,0,False,True
+2026-12-28,OZK,196,False,41.9,ATTESA,False,44.37,61.46,27.81,Alta,Financial Services,-0.155,16.4,RISK-ON,Bank OZK,0,0,False,True
+2026-12-28,QCOM,197,False,41.9,ATTESA,False,164.41,188.86,12.95,Media,Technology,0.017,35.8,RISK-ON,QUALCOMM Incorporated,0,0,False,True
+2026-12-28,WAL,198,False,41.8,ATTESA,False,63.86,100.12,36.22,Alta,Financial Services,-0.259,32.9,RISK-ON,Western Alliance Bancorporation,1,0,False,False
+2026-12-28,GNRC,199,False,41.7,CASSETTO,True,242.21,239.95,-0.94,Bassa,Industrials,0.056,18.3,RISK-ON,Generac Holdlings Inc.,1,0,False,True
+2026-12-28,HL,200,False,41.6,ATTESA,False,11.59,11.76,1.41,Bassa,Basic Materials,-0.054,66.0,RISK-ON,Hecla Mining Company,0,0,False,False
+2026-12-28,HOOD,201,False,41.6,PAC,True,73.83,37.94,-94.57,Bassa,Financial Services,0.203,41.7,RISK-ON,"Robinhood Markets, Inc.",1,0,False,True
+2026-12-28,CRM,202,False,41.4,ATTESA,False,156.03,359.25,56.57,Media,Technology,-0.147,41.6,RISK-ON,"Salesforce, Inc.",2,0,False,False
+2026-12-28,INGR,203,False,41.3,ATTESA,False,87.47,108.83,19.63,Bassa,Consumer Defensive,-0.213,27.4,RISK-ON,Ingredion Incorporated,1,0,False,True
+2026-12-28,INTC,204,False,41.3,PAC,True,58.44,39.47,-48.07,Bassa,Technology,0.312,58.9,RISK-ON,Intel Corporation,1,0,False,True
+2026-12-28,ZION,205,False,41.2,ATTESA,False,56.4,83.47,32.43,Alta,Financial Services,-0.231,22.0,RISK-ON,Zions Bancorporation N.A.,1,0,False,False
+2026-12-28,Q,206,False,41.1,PAC,True,109.7,168.1,34.74,Bassa,Technology,0.093,38.0,RISK-ON,"Qnity Electronics, Inc.",1,0,False,False
+2026-12-28,AIT,207,False,41.1,ATTESA,False,292.92,225.08,-30.14,Bassa,Industrials,-0.072,21.6,RISK-ON,Applied Industrial Technologies,0,0,False,True
+2026-12-28,SOLS,208,False,40.7,CASSETTO,True,71.85,43.43,-65.45,Bassa,Basic Materials,0.217,20.6,RISK-ON,Solstice Advanced Materials Inc,1,0,False,True
+2026-12-28,CVS,209,False,40.6,ATTESA,False,79.99,109.19,26.74,Media,Healthcare,-0.029,26.8,RISK-ON,CVS Health Corporation,0,0,False,True
+2026-12-28,PNC,210,False,40.5,ATTESA,False,203.13,256.23,20.72,Alta,Financial Services,-0.112,20.8,RISK-ON,"PNC Financial Services Group, I",0,0,False,True
+2026-12-28,SITM,211,False,40.5,PAC,True,158.15,193.58,18.3,Media,Technology,0.154,47.4,RISK-ON,SiTime Corporation,1,0,False,False
+2026-12-28,DVN,212,False,40.4,ATTESA,False,43.41,54.37,20.16,Media,Energy,-0.217,16.3,RISK-ON,Devon Energy Corporation,0,0,False,True
+2026-12-28,LUV,213,False,40.3,ATTESA,False,43.27,72.58,40.38,Media,Industrials,-0.07,20.1,RISK-ON,Southwest Airlines Company,1,0,False,True
+2026-12-28,CPRT,214,False,40.3,ATTESA,False,33.96,29.86,-13.74,Media,Industrials,-0.164,18.7,RISK-ON,"Copart, Inc.",0,0,False,True
+2026-12-28,EQT,215,False,39.9,ATTESA,False,46.99,63.73,26.27,Media,Energy,-0.238,30.5,RISK-ON,EQT Corporation,1,0,False,False
+2026-12-28,UNH,216,False,39.8,ATTESA,False,355.21,492.94,27.94,Media,Healthcare,-0.051,22.1,RISK-ON,UnitedHealth Group Incorporated,0,0,False,False
+2026-12-28,ACM,217,False,39.6,ATTESA,False,80.49,98.29,18.11,Media,Industrials,-0.04,25.2,RISK-ON,AECOM,0,0,False,True
+2026-12-28,VOYA,218,False,39.5,ATTESA,False,90.08,136.12,33.82,Media,Financial Services,-0.09,15.2,RISK-ON,"Voya Financial, Inc.",1,0,False,True
+2026-12-28,EWBC,219,False,39.4,ATTESA,False,114.99,141.77,18.89,Alta,Financial Services,-0.221,16.3,RISK-ON,"East West Bancorp, Inc.",0,0,False,True
+2026-12-28,NOVT,220,False,39.4,CASSETTO,True,145.71,136.64,-6.64,Media,Technology,0.076,17.4,RISK-ON,Novanta Inc.,1,0,False,True
+2026-12-28,PFG,221,False,39.3,ATTESA,False,99.38,120.17,17.3,Media,Financial Services,-0.267,17.4,RISK-ON,Principal Financial Group Inc,0,0,False,True
+2026-12-28,XYL,222,False,39.3,ATTESA,False,98.36,98.71,0.36,Alta,Industrials,-0.053,31.8,RISK-ON,Xylem Inc.,1,0,True,False
+2026-12-28,FSLR,223,False,39.3,PAC,True,149.97,106.65,-40.62,Bassa,Technology,0.093,53.3,RISK-ON,"First Solar, Inc.",0,0,False,True
+2026-12-28,UMBF,224,False,39.2,ATTESA,False,115.51,157.31,26.57,Alta,Financial Services,-0.297,24.1,RISK-ON,UMB Financial Corporation,1,0,False,False
+2026-12-28,WMS,225,False,39.2,ATTESA,False,114.34,121.01,5.51,Media,Industrials,-0.078,35.9,RISK-ON,"Advanced Drainage Systems, Inc.",1,0,False,False
+2026-12-28,BSX,226,False,38.8,ATTESA,False,47.04,49.89,5.71,Bassa,Healthcare,-0.078,53.4,RISK-ON,Boston Scientific Corporation,0,0,False,True
+2026-12-28,PWR,227,False,38.8,CASSETTO,True,669.14,369.29,-81.2,Bassa,Industrials,0.074,15.1,RISK-ON,"Quanta Services, Inc.",1,0,False,True
+2026-12-28,GDDY,228,False,38.7,BREVE/MEDIO,True,104.37,177.69,41.26,Bassa,Technology,-0.092,18.2,RISK-ON,GoDaddy Inc.,2,0,True,False
+2026-12-28,SF,229,False,38.7,ATTESA,False,64.97,84.29,22.92,Media,Financial Services,-0.149,26.3,RISK-ON,Stifel Financial Corporation,0,0,False,True
+2026-12-28,WFC,230,False,38.7,ATTESA,False,79.61,95.88,16.97,Alta,Financial Services,-0.03,16.7,RISK-ON,Wells Fargo & Company,0,0,False,True
+2026-12-28,CNC,231,False,38.6,ATTESA,False,64.35,103.78,38.0,Bassa,Healthcare,-0.043,17.6,RISK-ON,Centene Corporation,0,0,False,True
+2026-12-28,DCI,232,False,38.5,EVITARE,False,88.19,82.9,-6.39,Media,Industrials,-0.061,21.0,RISK-ON,"Donaldson Company, Inc.",0,0,False,True
+2026-12-28,IT,233,False,38.4,ATTESA,False,174.64,282.11,38.09,Media,Technology,-0.182,31.7,RISK-ON,"Gartner, Inc.",1,0,False,False
+2026-12-28,PNFP,234,False,38.2,BREVE/MEDIO,True,87.28,119.13,26.74,Media,Financial Services,-0.239,20.1,RISK-ON,"Pinnacle Financial Partners, In",1,0,True,True
+2026-12-28,AOS,235,False,38.2,ATTESA,False,61.66,66.15,6.78,Alta,Industrials,-0.298,23.3,RISK-ON,A.O. Smith Corporation,0,0,False,True
+2026-12-28,WWD,236,False,38.2,CASSETTO,True,374.71,220.24,-70.14,Bassa,Industrials,0.149,16.7,RISK-ON,"Woodward, Inc.",2,0,False,True
+2026-12-28,STT,237,False,38.1,ATTESA,False,158.75,185.5,14.42,Media,Financial Services,-0.039,18.5,RISK-ON,State Street Corporation,0,0,False,False
+2026-12-28,NVR,238,False,38.0,ATTESA,False,4845.34,6229.67,22.22,Alta,Consumer Cyclical,-0.385,40.9,RISK-ON,"NVR, Inc.",1,0,False,False
+2026-12-28,SLB,239,False,38.0,ATTESA,False,47.4,34.76,-36.37,Bassa,Energy,-0.071,20.7,RISK-ON,SLB Limited,0,0,False,True
+2026-12-28,SANM,240,False,37.9,PAC,True,175.06,627.93,72.12,Bassa,Technology,0.208,39.4,RISK-ON,Sanmina Corporation,1,0,False,False
+2026-12-28,ONB,241,False,37.8,ATTESA,False,21.37,27.9,23.41,Alta,Financial Services,-0.168,21.0,RISK-ON,Old National Bancorp,0,0,False,True
+2026-12-28,USB,242,False,37.8,ATTESA,False,53.47,68.14,21.53,Alta,Financial Services,-0.215,18.3,RISK-ON,U.S. Bancorp,0,0,False,True
+2026-12-28,CBT,243,False,37.6,ATTESA,False,63.53,82.17,22.68,Media,Basic Materials,-0.277,32.0,RISK-ON,Cabot Corporation,1,0,False,False
+2026-12-28,CBRE,244,False,37.5,ATTESA,False,139.98,170.75,18.02,Bassa,Real Estate,-0.107,19.7,RISK-ON,CBRE Group Inc,1,0,True,True
+2026-12-28,PCAR,245,False,37.5,ATTESA,False,107.46,116.53,7.79,Media,Industrials,-0.272,21.0,RISK-ON,PACCAR Inc.,0,0,False,True
+2026-12-28,CG,246,False,37.3,ATTESA,False,37.15,57.61,35.51,Media,Financial Services,-0.188,43.1,RISK-ON,The Carlyle Group Inc.,1,0,False,True
+2026-12-28,NLY,247,False,37.2,BREVE/MEDIO,True,18.04,21.09,14.47,Bassa,Real Estate,-0.119,21.7,RISK-ON,Annaly Capital Management Inc.,1,0,True,True
+2026-12-28,DOV,248,False,37.2,ATTESA,False,197.18,200.6,1.71,Media,Industrials,-0.037,16.2,RISK-ON,Dover Corporation,0,0,False,False
+2026-12-28,SON,249,False,37.1,ATTESA,False,45.22,103.67,56.38,Media,Consumer Cyclical,-0.211,23.9,RISK-ON,Sonoco Products Company,1,0,False,False
+2026-12-28,RRX,250,False,37.1,PAC,True,173.44,212.97,18.56,Media,Industrials,0.065,29.9,RISK-ON,Regal Rexnord Corporation,2,0,False,True
+2026-12-28,TMUS,251,False,36.9,PAC,True,171.25,257.43,33.48,Bassa,Communication Services,0.071,22.0,RISK-ON,"T-Mobile US, Inc.",1,0,False,True
+2026-12-28,PR,252,False,36.9,ATTESA,False,20.69,28.04,26.22,Bassa,Energy,-0.26,20.0,RISK-ON,Permian Resources Corporation,0,0,False,True
+2026-12-28,HII,253,False,36.8,ATTESA,False,319.86,349.42,8.46,Media,Industrials,-0.04,29.5,RISK-ON,"Huntington Ingalls Industries, ",0,0,False,False
+2026-12-28,TROW,254,False,36.4,ATTESA,False,94.89,118.22,19.73,Media,Financial Services,-0.309,20.1,RISK-ON,"T. Rowe Price Group, Inc.",0,0,False,False
+2026-12-28,JKHY,255,False,36.4,ATTESA,False,159.53,96.7,-64.97,Bassa,Technology,-0.015,16.2,RISK-ON,"Jack Henry & Associates, Inc.",0,0,False,True
+2026-12-28,AAL,256,False,36.3,PAC,True,12.25,18.9,35.18,Media,Industrials,0.07,34.8,RISK-ON,"American Airlines Group, Inc.",2,0,False,False
+2026-12-28,HWC,257,False,36.3,ATTESA,False,51.25,76.03,32.59,Media,Financial Services,-0.317,35.1,RISK-ON,Hancock Whitney Corporation,2,0,False,False
+2026-12-28,VLY,258,False,36.2,ATTESA,False,12.35,16.82,26.58,Alta,Financial Services,-0.269,17.3,RISK-ON,Valley National Bancorp,0,0,False,False
+2026-12-28,RJF,259,False,36.2,ATTESA,False,154.22,196.98,21.71,Media,Financial Services,-0.227,15.3,RISK-ON,"Raymond James Financial, Inc.",0,0,False,True
+2026-12-28,KEY,260,False,36.0,ATTESA,False,18.15,24.25,25.14,Alta,Financial Services,-0.309,23.1,RISK-ON,KeyCorp,0,0,False,False
+2026-12-28,GLPI,261,False,36.0,ATTESA,False,37.85,48.5,21.96,Bassa,Real Estate,-0.029,18.3,RISK-ON,"Gaming and Leisure Properties, ",1,0,False,True
+2026-12-28,TEX,262,False,36.0,ATTESA,False,60.66,74.0,18.03,Bassa,Industrials,0.036,18.3,RISK-ON,Terex Corporation,0,0,False,True
+2026-12-28,IBKR,263,False,36.0,ATTESA,False,81.82,39.21,-108.66,Bassa,Financial Services,-0.004,16.9,RISK-ON,"Interactive Brokers Group, Inc.",0,0,False,True
+2026-12-28,AXON,264,False,36.0,PAC,True,432.0,158.06,-173.32,Bassa,Industrials,0.201,35.0,RISK-ON,"Axon Enterprise, Inc.",0,0,False,True
+2026-12-28,CBSH,265,False,35.9,BREVE/MEDIO,True,45.24,52.34,13.57,Alta,Financial Services,-0.36,25.4,RISK-ON,"Commerce Bancshares, Inc.",2,0,True,False
+2026-12-28,IPGP,266,False,35.9,PAC,True,65.63,75.29,12.83,Bassa,Technology,0.058,57.9,RISK-ON,IPG Photonics Corporation,1,0,False,True
+2026-12-28,DHI,267,False,35.9,ATTESA,False,131.21,145.84,10.03,Alta,Consumer Cyclical,-0.343,22.7,RISK-ON,"D.R. Horton, Inc.",1,0,False,False
+2026-12-28,PINS,268,False,35.8,ATTESA,False,20.51,40.22,49.01,Bassa,Communication Services,-0.072,26.1,RISK-ON,"Pinterest, Inc.",1,0,False,False
+2026-12-28,AR,269,False,35.8,ATTESA,False,33.15,46.74,29.07,Media,Energy,-0.394,27.5,RISK-ON,Antero Resources Corporation,1,0,False,False
+2026-12-28,FNF,270,False,35.8,ATTESA,False,43.67,47.56,8.18,Media,Financial Services,-0.201,21.6,RISK-ON,"Fidelity National Financial, In",0,0,False,True
+2026-12-28,ZTS,271,False,35.6,ATTESA,False,84.33,84.22,-0.13,Alta,Healthcare,0.01,35.2,RISK-ON,Zoetis Inc.,0,0,False,True
+2026-12-28,XYZ,272,False,35.5,ATTESA,False,74.79,101.23,26.12,Bassa,Technology,-0.028,16.3,RISK-ON,"Block, Inc.",0,0,False,True
+2026-12-28,PLNT,273,False,35.5,ATTESA,False,55.46,70.83,21.69,Bassa,Consumer Cyclical,-0.008,49.8,RISK-ON,"Planet Fitness, Inc.",0,0,False,True
+2026-12-28,EBAY,274,False,35.4,ACCUMULO,True,97.47,127.26,23.41,Bassa,Consumer Cyclical,0.017,23.5,RISK-ON,eBay Inc.,1,0,False,False
+2026-12-28,GWRE,275,False,35.4,ATTESA,False,131.53,156.86,16.15,Bassa,Technology,-0.113,36.6,RISK-ON,"Guidewire Software, Inc.",1,0,False,False
+2026-12-28,OLLI,276,False,35.4,ATTESA,False,101.8,90.53,-12.45,Bassa,Consumer Defensive,0.028,15.9,RISK-ON,Ollie's Bargain Outlet Holdings,1,0,False,True
+2026-12-28,ASB,277,False,35.3,ATTESA,False,25.92,33.6,22.86,Alta,Financial Services,-0.26,18.8,RISK-ON,Associated Banc-Corp,1,0,False,True
+2026-12-28,SYNA,278,False,35.3,ATTESA,False,117.39,143.12,17.98,Media,Technology,-0.026,21.3,RISK-ON,Synaptics Incorporated,1,0,False,False
+2026-12-28,SARO,279,False,35.3,ATTESA,False,29.02,30.89,6.07,Media,Industrials,0.008,15.8,RISK-ON,"StandardAero, Inc.",1,0,False,True
+2026-12-28,BA,280,False,35.3,BREVE/MEDIO,True,161.74,99.35,-62.8,Bassa,Industrials,0.143,36.4,RISK-ON,Boeing Company (The),2,0,True,True
+2026-12-28,IESC,281,False,35.2,EVITARE,False,175.27,250.75,30.1,Media,Industrials,-0.174,57.1,RISK-ON,"IES Holdings, Inc.",1,0,False,False
+2026-12-28,SMG,282,False,35.1,ATTESA,False,51.59,75.17,31.37,Alta,Basic Materials,-0.345,30.0,RISK-ON,Scotts Miracle-Gro Company (The,1,0,False,False
+2026-12-28,AGNC,283,False,35.0,ATTESA,False,8.13,9.44,13.92,Bassa,Real Estate,-0.04,24.4,RISK-ON,AGNC Investment Corp.,0,0,False,True
+2026-12-28,DTM,284,False,35.0,ATTESA,False,126.86,55.14,-130.06,Bassa,Energy,0.018,15.3,RISK-ON,"DT Midstream, Inc.",0,0,False,True
+2026-12-28,FR,285,False,34.9,ATTESA,False,57.63,63.5,9.24,Bassa,Real Estate,-0.089,16.9,RISK-ON,"First Industrial Realty Trust, ",0,0,False,True
+2026-12-28,HLI,286,False,34.9,ATTESA,False,128.69,104.55,-23.08,Media,Financial Services,-0.038,32.8,RISK-ON,"Houlihan Lokey, Inc.",1,0,True,True
+2026-12-28,FNB,287,False,34.8,ATTESA,False,15.19,20.45,25.74,Alta,Financial Services,-0.292,21.3,RISK-ON,F.N.B. Corporation,1,0,False,False
+2026-12-28,AVAV,288,False,34.8,PAC,True,130.62,78.68,-66.01,Bassa,Industrials,0.21,68.0,RISK-ON,"AeroVironment, Inc.",0,0,False,True
+2026-12-28,SKYD,289,False,34.7,PAC,True,8.92,8.71,-2.39,Bassa,Communication Services,0.054,35.4,RISK-ON,Skydance Corporation,1,0,False,True
+2026-12-28,TJX,290,False,34.7,ATTESA,False,140.74,68.38,-105.82,Bassa,Consumer Cyclical,-0.15,16.7,RISK-ON,"TJX Companies, Inc. (The)",1,0,False,True
+2026-12-28,DOCN,291,False,34.5,PAC,True,81.65,63.03,-29.55,Bassa,Technology,0.075,56.5,RISK-ON,"DigitalOcean Holdings, Inc.",2,0,False,True
+2026-12-28,PATH,292,False,34.4,ATTESA,False,9.15,15.77,41.97,Bassa,Technology,-0.315,51.4,RISK-ON,"UiPath, Inc.",1,0,False,False
+2026-12-28,KNX,293,False,34.4,ATTESA,False,59.76,78.17,23.55,Alta,Industrials,-0.127,27.4,RISK-ON,Knight-Swift Transportation Hol,0,0,False,False
+2026-12-28,COLB,294,False,34.4,ATTESA,False,25.84,32.93,21.54,Alta,Financial Services,-0.281,21.3,RISK-ON,"Columbia Banking System, Inc.",1,0,False,True
+2026-12-28,VC,295,False,34.4,ATTESA,False,85.9,109.0,21.19,Bassa,Consumer Cyclical,-0.155,31.8,RISK-ON,Visteon Corporation,0,0,False,False
+2026-12-28,NKE,296,False,34.3,BREVE/MEDIO,True,33.69,23.07,-46.01,Media,Consumer Cyclical,-0.097,48.9,RISK-ON,"Nike, Inc.",1,0,True,True
+2026-12-28,COF,297,False,34.2,ATTESA,False,171.33,285.79,40.05,Media,Financial Services,-0.248,33.0,RISK-ON,Capital One Financial Corporati,1,0,False,False
+2026-12-28,CFG,298,False,34.2,ATTESA,False,55.81,74.66,25.25,Media,Financial Services,-0.236,25.3,RISK-ON,"Citizens Financial Group, Inc.",0,0,False,False
+2026-12-28,SWK,299,False,34.2,ATTESA,False,102.49,115.73,11.44,Bassa,Industrials,-0.11,15.8,RISK-ON,"Stanley Black & Decker, Inc.",0,0,False,True
+2026-12-28,HBAN,300,False,34.1,ATTESA,False,13.48,18.08,25.44,Media,Financial Services,-0.257,27.8,RISK-ON,Huntington Bancshares Incorpora,0,0,False,True
+2026-12-28,TRMB,301,False,34.1,ATTESA,False,57.77,74.64,22.6,Media,Technology,-0.145,29.5,RISK-ON,Trimble Inc.,0,0,False,True
+2026-12-28,PPC,302,False,34.1,CASSETTO,True,30.56,32.91,7.15,Bassa,Consumer Defensive,0.081,31.8,RISK-ON,Pilgrim's Pride Corporation,1,0,False,True
+2026-12-28,IP,303,False,34.0,BREVE/MEDIO,True,30.55,44.95,32.03,Media,Consumer Cyclical,-0.184,36.4,RISK-ON,International Paper Company,2,0,True,False
+2026-12-28,EVR,304,False,34.0,ATTESA,False,279.93,254.58,-9.96,Media,Financial Services,-0.02,27.2,RISK-ON,Evercore Inc.,0,0,False,True
+2026-12-28,ELF,305,False,34.0,BREVE/MEDIO,True,96.47,78.78,-22.45,Media,Consumer Defensive,-0.038,24.8,RISK-ON,"e.l.f. Beauty, Inc.",3,0,True,False
+2026-12-28,ALGN,306,False,33.9,ATTESA,False,145.93,184.79,21.03,Bassa,Healthcare,-0.211,27.2,RISK-ON,"Align Technology, Inc.",0,0,False,False
+2026-12-28,HOMB,307,False,33.9,ATTESA,False,25.77,31.09,17.11,Alta,Financial Services,-0.215,17.7,RISK-ON,"Home BancShares, Inc.",1,0,False,True
+2026-12-28,ADBE,308,False,33.8,BREVE/MEDIO,True,207.25,232.39,10.82,Bassa,Technology,0.004,41.9,RISK-ON,Adobe Inc.,1,0,True,False
+2026-12-28,BC,309,False,33.7,ATTESA,False,72.46,96.89,25.22,Bassa,Consumer Cyclical,-0.116,17.9,RISK-ON,Brunswick Corporation,0,0,False,True
+2026-12-28,HIMS,310,False,33.6,BREVE/MEDIO,True,12.83,22.5,42.98,Bassa,Healthcare,0.087,67.1,RISK-ON,"Hims & Hers Health, Inc.",1,0,True,False
+2026-12-28,MTB,311,False,33.6,ATTESA,False,191.84,240.88,20.36,Alta,Financial Services,-0.261,23.9,RISK-ON,M&T Bank Corporation,1,0,False,True
+2026-12-28,BG,312,False,33.5,ATTESA,False,89.09,197.08,54.79,Media,Consumer Defensive,-0.181,33.0,RISK-ON,Bunge Limited,1,0,False,False
+2026-12-28,ROL,313,False,33.4,ATTESA,False,38.71,19.35,-100.0,Bassa,Consumer Cyclical,0.004,40.5,RISK-ON,"Rollins, Inc.",1,0,False,True
+2026-12-28,GGG,314,False,33.3,ATTESA,False,70.86,58.76,-20.59,Media,Industrials,-0.156,25.1,RISK-ON,Graco Inc.,0,0,False,False
+2026-12-28,WTFC,315,False,32.9,ATTESA,False,131.3,170.13,22.82,Alta,Financial Services,-0.252,20.9,RISK-ON,Wintrust Financial Corporation,1,0,False,False
+2026-12-28,TSLA,316,False,32.9,CASSETTO,True,385.83,407.37,5.29,Bassa,Consumer Cyclical,0.123,17.8,RISK-ON,"Tesla, Inc.",0,0,False,True
+2026-12-28,SSB,317,False,32.7,ATTESA,False,88.23,115.94,23.9,Alta,Financial Services,-0.436,20.9,RISK-ON,SouthState Bank Corporation,1,0,False,False
+2026-12-28,TOL,318,False,32.4,ATTESA,False,131.56,147.73,10.95,Media,Consumer Cyclical,-0.251,21.4,RISK-ON,"Toll Brothers, Inc.",0,0,False,False
+2026-12-28,TRU,319,False,32.4,ATTESA,False,73.0,63.48,-14.99,Media,Financial Services,-0.339,17.5,RISK-ON,TransUnion,0,0,False,True
+2026-12-28,HSY,320,False,32.3,ATTESA,False,180.25,181.59,0.74,Alta,Consumer Defensive,0.017,22.9,RISK-ON,The Hershey Company,0,0,False,True
+2026-12-28,NTRS,321,False,32.2,ATTESA,False,156.51,155.92,-0.38,Media,Financial Services,-0.068,19.3,RISK-ON,Northern Trust Corporation,1,0,False,True
+2026-12-28,NOV,322,False,32.2,ATTESA,False,18.02,14.57,-23.64,Media,Energy,-0.06,17.1,RISK-ON,NOV Inc.,0,0,False,True
+2026-12-28,PB,323,False,32.1,ATTESA,False,62.76,79.73,21.29,Media,Financial Services,-0.361,16.0,RISK-ON,"Prosperity Bancshares, Inc.",1,0,False,False
+2026-12-28,ADM,324,False,32.0,ATTESA,False,62.74,103.34,39.29,Media,Consumer Defensive,-0.34,28.8,RISK-ON,Archer-Daniels-Midland Company,2,0,False,False
+2026-12-28,AVTR,325,False,31.9,ATTESA,False,14.18,15.77,10.06,Bassa,Healthcare,-0.017,18.7,RISK-ON,"Avantor, Inc.",1,0,True,False
+2026-12-28,ALK,326,False,31.8,PAC,True,36.95,42.51,13.08,Media,Industrials,0.06,39.1,RISK-ON,"Alaska Air Group, Inc.",1,0,False,True
+2026-12-28,RF,327,False,31.7,ATTESA,False,24.56,30.59,19.72,Alta,Financial Services,-0.301,22.8,RISK-ON,Regions Financial Corporation,0,0,False,False
+2026-12-28,RGLD,328,False,31.5,CASSETTO,True,258.15,187.7,-37.53,Media,Basic Materials,0.149,15.2,RISK-ON,"Royal Gold, Inc.",1,0,False,False
+2026-12-28,UNM,329,False,31.2,ATTESA,False,78.23,96.69,19.09,Media,Financial Services,0.032,18.7,RISK-ON,Unum Group,0,0,False,True
+2026-12-28,KKR,330,False,31.2,ATTESA,False,93.94,86.06,-9.16,Media,Financial Services,-0.041,31.0,RISK-ON,KKR & Co. Inc.,0,0,False,True
+2026-12-28,JBHT,331,False,30.9,ATTESA,False,226.34,167.37,-35.23,Media,Industrials,-0.02,24.2,RISK-ON,"J.B. Hunt Transport Services, I",0,0,False,True
+2026-12-28,GEF,332,False,30.8,BREVE/MEDIO,True,59.42,85.6,30.58,Media,Consumer Cyclical,-0.276,33.2,RISK-ON,Greif Inc.,3,0,True,False
+2026-12-28,EXE,333,False,30.8,ATTESA,False,82.36,98.63,16.5,Alta,Energy,-0.259,26.9,RISK-ON,Expand Energy Corporation,1,0,False,False
+2026-12-28,CDP,334,False,30.7,ATTESA,False,32.03,37.38,14.3,Bassa,Real Estate,-0.082,16.9,RISK-ON,COPT Defense Properties,1,0,False,True
+2026-12-28,DDOG,335,False,30.7,ATTESA,False,194.53,102.34,-90.09,Bassa,Technology,0.015,35.3,RISK-ON,"Datadog, Inc.",0,0,False,True
+2026-12-28,FITB,336,False,30.6,ATTESA,False,47.21,59.69,20.91,Media,Financial Services,-0.234,20.0,RISK-ON,Fifth Third Bancorp,0,0,False,False
+2026-12-28,PNR,337,False,30.6,ATTESA,False,66.58,75.6,11.93,Media,Industrials,-0.397,38.1,RISK-ON,Pentair plc.,0,0,False,True
+2026-12-28,NVST,338,False,30.4,EVITARE,False,23.57,28.15,16.28,Alta,Healthcare,-0.218,22.5,RISK-ON,Envista Holdings Corporation,1,0,True,True
+2026-12-28,TTWO,339,False,30.1,BREVE/MEDIO,True,210.2,177.53,-18.4,Bassa,Communication Services,0.03,21.0,RISK-ON,"Take-Two Interactive Software, ",1,0,True,False
+2026-12-28,SCI,340,False,30.0,PAC,True,75.58,51.98,-45.4,Bassa,Consumer Cyclical,0.064,16.2,RISK-ON,Service Corporation Internation,1,0,False,True
+2026-12-28,HUBS,341,False,29.9,ATTESA,False,159.87,222.67,28.2,Bassa,Technology,-0.134,60.7,RISK-ON,"HubSpot, Inc.",1,0,False,False
+2026-12-28,PHM,342,False,29.9,ATTESA,False,113.81,112.91,-0.8,Media,Consumer Cyclical,-0.3,20.6,RISK-ON,"PulteGroup, Inc.",1,0,True,False
+2026-12-28,UBSI,343,False,29.8,ATTESA,False,41.66,48.0,13.21,Alta,Financial Services,-0.207,16.7,RISK-ON,"United Bankshares, Inc.",1,0,False,False
+2026-12-28,SYK,344,False,29.8,ATTESA,False,299.24,339.86,11.95,Bassa,Healthcare,-0.218,22.5,RISK-ON,Stryker Corporation,0,0,False,True
+2026-12-28,CHRW,345,False,29.5,ATTESA,False,147.44,127.72,-15.44,Bassa,Industrials,-0.058,29.3,RISK-ON,"C.H. Robinson Worldwide, Inc.",1,0,False,True
+2026-12-28,BROS,346,False,29.2,ATTESA,False,32.99,37.94,13.04,Media,Consumer Cyclical,-0.148,55.4,RISK-ON,Dutch Bros Inc.,1,0,False,True
+2026-12-28,LSTR,347,False,29.2,ATTESA,False,150.66,127.57,-18.1,Bassa,Industrials,-0.137,33.7,RISK-ON,"Landstar System, Inc.",0,0,False,True
+2026-12-28,FBIN,348,False,29.0,ATTESA,False,45.98,51.28,10.33,Alta,Industrials,-0.108,27.4,RISK-ON,"Fortune Brands Innovations, Inc",0,0,False,False
+2026-12-28,ACN,349,False,29.0,EVITARE,False,227.42,244.76,7.09,Alta,Technology,-0.074,19.6,RISK-ON,Accenture plc,1,0,True,False
+2026-12-28,CVNA,350,False,28.8,ATTESA,False,79.92,25.71,-210.91,Bassa,Consumer Cyclical,0.012,17.9,RISK-ON,Carvana Co.,0,0,False,True
+2026-12-28,MLM,351,False,28.7,CASSETTO,True,566.5,391.98,-44.52,Bassa,Basic Materials,0.064,19.9,RISK-ON,"Martin Marietta Materials, Inc.",2,0,False,True
+2026-12-28,UGI,352,False,28.5,ATTESA,False,32.63,52.84,38.25,Bassa,Utilities,-0.205,17.6,RISK-ON,UGI Corporation,1,0,False,False
+2026-12-28,AVNT,353,False,28.2,ATTESA,False,41.36,53.12,22.15,Media,Basic Materials,-0.235,15.2,RISK-ON,Avient Corporation,0,0,False,False
+2026-12-28,MMS,354,False,28.1,EVITARE,False,60.59,154.87,60.88,Bassa,Industrials,-0.063,38.1,RISK-ON,"Maximus, Inc.",0,0,False,True
+2026-12-28,TXCP,355,False,28.1,ATTESA,False,84.16,100.81,16.52,Alta,Financial Services,-0.479,22.3,RISK-ON,"Texas Capital Bancshares, Inc.",0,0,False,False
+2026-12-28,NFG,356,False,27.8,ATTESA,False,70.34,76.92,8.56,Bassa,Energy,-0.266,26.2,RISK-ON,National Fuel Gas Company,0,0,False,True
+2026-12-28,AMKR,357,False,27.8,PAC,True,31.15,33.18,6.11,Bassa,Technology,0.106,67.6,RISK-ON,"Amkor Technology, Inc.",1,0,False,False
+2026-12-28,SLGN,358,False,27.5,ATTESA,False,38.74,57.46,32.58,Bassa,Consumer Cyclical,-0.233,20.2,RISK-ON,Silgan Holdings Inc.,0,0,False,True
+2026-12-28,COIN,359,False,27.4,BREVE/MEDIO,True,98.08,29.89,-228.17,Bassa,Financial Services,-0.038,62.7,RISK-ON,"Coinbase Global, Inc.",1,0,True,True
+2026-12-28,SAIC,360,False,27.3,EVITARE,False,149.74,223.48,33.0,Media,Technology,-0.154,15.2,RISK-ON,Science Applications Internatio,1,0,False,False
+2026-12-28,MS,361,False,27.3,ATTESA,False,167.95,163.12,-2.96,Media,Financial Services,-0.183,26.8,RISK-ON,Morgan Stanley,0,0,False,True
+2026-12-28,COO,362,False,27.2,PAC,True,58.55,65.73,10.93,Bassa,Healthcare,0.061,31.2,RISK-ON,"The Cooper Companies, Inc.",1,0,False,True
+2026-12-28,WSO,363,False,27.2,ATTESA,False,284.18,219.34,-29.56,Media,Industrials,-0.019,36.9,RISK-ON,"Watsco, Inc.",1,0,False,False
+2026-12-28,PSN,364,False,27.1,EVITARE,False,55.85,62.75,11.0,Bassa,Technology,-0.014,25.2,RISK-ON,Parsons Corporation,0,0,False,False
+2026-12-28,CFR,365,False,26.6,ATTESA,False,129.33,145.24,10.96,Alta,Financial Services,-0.164,23.3,RISK-ON,"Cullen/Frost Bankers, Inc.",1,0,False,False
+2026-12-28,MRNA,366,False,26.6,ATTESA,False,234.82,169.89,-38.21,Bassa,Healthcare,-0.051,16.9,RISK-ON,"Moderna, Inc.",1,0,False,True
+2026-12-28,KRG,367,False,26.5,ATTESA,False,24.47,27.67,11.55,Bassa,Real Estate,-0.202,17.2,RISK-ON,Kite Realty Group Trust,1,0,False,False
+2026-12-28,CRH,368,False,26.5,ATTESA,False,88.75,75.31,-17.84,Bassa,Basic Materials,-0.231,31.5,RISK-ON,CRH PLC,0,0,False,True
+2026-12-28,TWLO,369,False,26.1,ATTESA,False,174.23,151.07,-15.33,Bassa,Technology,-0.198,43.5,RISK-ON,Twilio Inc.,0,0,False,False
+2026-12-28,LOW,370,False,25.9,ATTESA,False,219.73,182.86,-20.16,Media,Consumer Cyclical,-0.215,23.7,RISK-ON,"Lowe's Companies, Inc.",0,0,False,True
+2026-12-28,WING,371,False,25.8,ATTESA,False,162.68,88.79,-83.22,Bassa,Consumer Cyclical,-0.02,45.8,RISK-ON,Wingstop Inc.,1,0,False,False
+2026-12-28,OTIS,372,False,25.6,ATTESA,False,71.36,75.53,5.52,Alta,Industrials,-0.153,23.2,RISK-ON,Otis Worldwide Corporation,0,0,False,True
+2026-12-28,FCFS,373,False,25.4,ATTESA,False,177.58,151.36,-17.32,Bassa,Financial Services,-0.01,25.5,RISK-ON,"FirstCash Holdings, Inc.",1,0,False,False
+2026-12-28,AZO,374,False,25.3,ATTESA,False,3055.01,3506.62,12.88,Media,Consumer Cyclical,-0.236,21.4,RISK-ON,"AutoZone, Inc.",0,0,False,True
+2026-12-28,HRL,375,False,25.3,ATTESA,False,18.93,21.19,10.65,Media,Consumer Defensive,-0.084,27.3,RISK-ON,Hormel Foods Corporation,0,0,False,False
+2026-12-28,PII,376,False,25.0,ATTESA,False,61.2,65.2,6.13,Bassa,Consumer Cyclical,-0.155,19.9,RISK-ON,Polaris Inc.,0,0,False,True
+2026-12-28,FFIN,377,False,25.0,ATTESA,False,25.32,25.55,0.88,Media,Financial Services,-0.285,29.6,RISK-ON,"First Financial Bankshares, Inc",1,0,False,False
+2026-12-28,JHX,378,False,24.9,ATTESA,False,24.65,18.88,-30.59,Media,Basic Materials,-0.156,21.6,RISK-ON,James Hardie Industries plc.,0,0,False,True
+2026-12-28,SW,379,False,24.4,ATTESA,False,39.32,53.17,26.05,Bassa,Consumer Cyclical,-0.19,22.9,RISK-ON,Smurfit WestRock plc,0,0,False,True
+2026-12-28,POR,380,False,23.9,ATTESA,False,44.74,56.78,21.2,Media,Utilities,-0.239,15.2,RISK-ON,Portland General Electric Co,1,0,False,False
+2026-12-28,FANG,381,False,23.8,EVITARE,False,175.01,232.2,24.63,Media,Energy,-0.237,18.8,RISK-ON,"Diamondback Energy, Inc.",0,0,False,True
+2026-12-28,TTC,382,False,23.6,EVITARE,False,91.56,95.17,3.79,Alta,Industrials,-0.196,17.1,RISK-ON,Toro Company (The),3,0,True,False
+2026-12-28,HRB,383,False,23.4,EVITARE,False,47.46,171.55,72.33,Media,Consumer Cyclical,-0.156,17.5,RISK-ON,"H&R Block, Inc.",1,0,False,True
+2026-12-28,XRAY,384,False,23.4,ATTESA,False,7.84,11.84,33.78,Bassa,Healthcare,-0.237,46.9,RISK-ON,DENTSPLY SIRONA Inc.,0,0,False,True
+2026-12-28,NEU,385,False,23.1,EVITARE,False,696.4,639.97,-8.82,Media,Basic Materials,-0.336,28.5,RISK-ON,NewMarket Corp,2,0,False,True
+2026-12-28,DLB,386,False,22.9,EVITARE,False,50.56,77.12,34.44,Media,Industrials,-0.367,26.3,RISK-ON,Dolby Laboratories,3,0,False,False
+2026-12-28,BX,387,False,22.8,ATTESA,False,115.25,88.32,-30.49,Media,Financial Services,-0.19,27.3,RISK-ON,Blackstone Inc.,0,0,False,True
+2026-12-28,ARWR,388,False,22.7,ATTESA,False,44.1,104.23,57.69,Bassa,Healthcare,-0.233,53.8,RISK-ON,"Arrowhead Pharmaceuticals, Inc.",0,0,False,False
+2026-12-28,FLG,389,False,22.7,ATTESA,False,9.56,10.69,10.61,Media,Financial Services,-0.349,38.0,RISK-ON,"Flagstar Bank, N.A.",0,0,False,False
+2026-12-28,AXP,390,False,22.7,ATTESA,False,306.86,242.46,-26.56,Media,Financial Services,-0.201,19.8,RISK-ON,American Express Company,0,0,False,True
+2026-12-28,FICO,391,False,22.6,ATTESA,False,640.4,779.33,17.83,Bassa,Technology,-0.136,64.0,RISK-ON,Fair Isaac Corporation,0,0,False,False
+2026-12-28,WY,392,False,22.2,ATTESA,False,19.49,26.64,26.83,Bassa,Real Estate,-0.028,27.2,RISK-ON,Weyerhaeuser Company,0,0,False,False
+2026-12-28,DECK,393,False,22.2,EVITARE,False,74.92,98.02,23.56,Alta,Consumer Cyclical,-0.362,38.7,RISK-ON,Deckers Outdoor Corporation,1,0,False,True
+2026-12-28,MUSA,394,False,21.9,EVITARE,False,491.22,545.42,9.94,Alta,Consumer Cyclical,-0.174,22.6,RISK-ON,Murphy USA Inc.,2,0,False,True
+2026-12-28,GBCI,395,False,21.9,ATTESA,False,39.99,43.16,7.34,Media,Financial Services,-0.302,25.5,RISK-ON,"Glacier Bancorp, Inc.",1,0,False,False
+2026-12-28,EXP,396,False,21.9,ATTESA,False,172.26,151.38,-13.79,Media,Basic Materials,-0.163,29.7,RISK-ON,Eagle Materials Inc,0,0,False,False
+2026-12-28,M,397,False,21.8,EVITARE,False,17.87,42.31,57.76,Media,Consumer Cyclical,-0.267,31.5,RISK-ON,Macy's Inc,2,0,False,False
+2026-12-28,CARR,398,False,21.5,ATTESA,False,50.64,53.57,5.47,Media,Industrials,-0.145,33.5,RISK-ON,Carrier Global Corporation,0,0,False,True
+2026-12-28,ADSK,399,False,21.1,EVITARE,False,216.89,306.95,29.34,Media,Technology,-0.267,28.4,RISK-ON,"Autodesk, Inc.",1,0,False,False
+2026-12-28,FND,400,False,20.6,ATTESA,False,44.25,39.7,-11.45,Media,Consumer Cyclical,-0.176,42.9,RISK-ON,"Floor & Decor Holdings, Inc.",2,0,True,True
+2026-12-28,AMCR,401,False,20.4,ATTESA,False,41.24,49.23,16.23,Bassa,Consumer Cyclical,-0.34,15.8,RISK-ON,Amcor plc,1,0,False,True
+2026-12-28,KBH,402,False,20.0,ATTESA,False,40.16,43.03,6.68,Media,Consumer Cyclical,-0.213,39.7,RISK-ON,KB Home,1,0,False,True
+2026-12-28,SCHW,403,False,19.9,EVITARE,False,95.2,92.75,-2.64,Media,Financial Services,-0.168,16.6,RISK-ON,Charles Schwab Corporation (The,0,0,False,True
+2026-12-28,GAP,404,False,19.7,EVITARE,False,18.99,26.2,27.52,Bassa,Consumer Cyclical,-0.227,33.8,RISK-ON,"Gap, Inc. (The)",2,0,True,False
+2026-12-28,RRC,405,False,19.7,ATTESA,False,46.18,43.32,-6.59,Media,Energy,-0.458,18.7,RISK-ON,Range Resources Corporation,0,0,False,False
+2026-12-28,TTEK,406,False,19.6,EVITARE,False,35.04,32.33,-8.38,Media,Industrials,-0.27,18.1,RISK-ON,"Tetra Tech, Inc.",0,0,False,True
+2026-12-28,SWKS,407,False,19.2,ATTESA,False,79.02,79.94,1.16,Bassa,Technology,-0.216,15.3,RISK-ON,"Skyworks Solutions, Inc.",1,0,False,False
+2026-12-28,BSY,408,False,19.1,EVITARE,False,36.64,50.43,27.34,Media,Technology,-0.202,23.8,RISK-ON,"Bentley Systems, Incorporated",1,0,False,False
+2026-12-28,RYN,409,False,19.0,ATTESA,False,19.21,25.0,23.16,Bassa,Real Estate,-0.316,18.5,RISK-ON,Rayonier Inc. REIT,0,0,False,False
+2026-12-28,KNF,410,False,19.0,ATTESA,False,53.19,35.32,-50.61,Bassa,Basic Materials,-0.091,44.8,RISK-ON,Knife Riv Holding Co.,1,0,False,True
+2026-12-28,FIVE,411,False,18.9,EVITARE,False,166.65,206.8,19.42,Bassa,Consumer Cyclical,-0.234,36.8,RISK-ON,"Five Below, Inc.",2,0,False,False
+2026-12-28,CSGP,412,False,18.0,ATTESA,False,31.84,35.67,10.73,Bassa,Real Estate,-0.32,54.9,RISK-ON,"CoStar Group, Inc.",0,0,False,True
+2026-12-28,FISV,413,False,17.8,ATTESA,False,51.03,64.83,21.29,Bassa,N/D,-0.153,27.5,RISK-ON,"Fiserv, Inc.",0,0,False,True
+2026-12-28,ULTA,414,False,17.4,EVITARE,False,604.03,482.25,-25.25,Media,Consumer Cyclical,-0.144,15.5,RISK-ON,"Ulta Beauty, Inc.",1,0,False,False
+2026-12-28,TSCO,415,False,16.3,ATTESA,False,36.98,24.68,-49.84,Media,Consumer Cyclical,-0.182,32.6,RISK-ON,Tractor Supply Company,0,0,False,True
+2026-12-28,UFPI,416,False,16.2,ATTESA,False,72.83,58.28,-24.96,Media,Basic Materials,-0.314,37.3,RISK-ON,"UFP Industries, Inc.",1,0,False,True
+2026-12-28,CROX,417,False,16.1,EVITARE,False,142.08,191.72,25.89,Bassa,Consumer Cyclical,-0.249,15.4,RISK-ON,"Crocs, Inc.",0,0,False,False
+2026-12-28,GPC,418,False,14.8,EVITARE,False,118.69,138.1,14.06,Bassa,Consumer Cyclical,-0.156,18.8,RISK-ON,Genuine Parts Company,0,0,False,False
+2026-12-28,YETI,419,False,14.5,EVITARE,False,32.59,47.5,31.39,Bassa,Consumer Cyclical,-0.303,39.6,RISK-ON,"YETI Holdings, Inc.",2,0,True,False
+2026-12-28,IBOC,420,False,14.1,EVITARE,False,58.88,76.46,23.0,Bassa,Financial Services,-0.526,24.2,RISK-ON,International Bancshares Corpor,1,0,False,False
+2026-12-28,BJ,421,False,13.9,EVITARE,False,94.23,90.46,-4.17,Media,Consumer Defensive,-0.137,16.9,RISK-ON,"BJ's Wholesale Club Holdings, I",1,0,False,False
+2026-12-28,STZ,422,False,13.5,EVITARE,False,130.92,156.17,16.17,Media,Consumer Defensive,-0.28,20.6,RISK-ON,"Constellation Brands, Inc.",0,0,False,False
+2026-12-28,GIS,423,False,13.5,ATTESA,False,31.36,33.72,7.0,Bassa,Consumer Defensive,-0.308,33.3,RISK-ON,"General Mills, Inc.",0,0,False,False
+2026-12-28,DOW,424,False,13.1,ATTESA,False,26.64,23.71,-12.35,Media,Basic Materials,-0.297,35.6,RISK-ON,Dow Inc.,0,0,False,False
+2026-12-28,VFC,425,False,12.6,ATTESA,False,17.92,21.02,14.74,Bassa,Consumer Cyclical,-0.339,19.7,RISK-ON,V.F. Corporation,0,0,False,False
+2026-12-28,RBA,426,False,12.5,ATTESA,False,91.68,81.92,-11.91,Media,Industrials,-0.344,22.4,RISK-ON,"RB Global, Inc.",0,0,False,False
+2026-12-28,CHDN,427,False,11.1,EVITARE,False,95.35,111.26,14.3,Media,Consumer Cyclical,-0.214,17.4,RISK-ON,"Churchill Downs, Incorporated",0,0,False,False
+2026-12-28,WLK,428,False,11.1,ATTESA,False,57.12,56.66,-0.82,Bassa,Basic Materials,-0.226,53.0,RISK-ON,Westlake Corporation,1,0,False,False
+2026-12-28,LPX,429,False,11.0,ATTESA,False,68.48,45.34,-51.02,Bassa,Industrials,-0.271,30.6,RISK-ON,Louisiana-Pacific Corporation,0,0,False,False
+2026-12-28,COLM,430,False,10.7,EVITARE,False,67.08,74.86,10.39,Alta,Consumer Cyclical,-0.477,17.8,RISK-ON,Columbia Sportswear Company,0,0,False,False
+2026-12-28,WSM,431,False,8.8,EVITARE,False,175.39,143.11,-22.55,Bassa,Consumer Cyclical,-0.459,36.1,RISK-ON,"Williams-Sonoma, Inc.",1,0,False,False
+2026-12-28,ROST,432,False,7.7,EVITARE,False,196.77,108.1,-82.03,Bassa,Consumer Cyclical,-0.273,23.1,RISK-ON,"Ross Stores, Inc.",1,0,False,True
+2026-12-28,CAVA,433,False,7.6,EVITARE,False,54.41,20.95,-159.66,Bassa,Consumer Cyclical,-0.072,44.9,RISK-ON,"CAVA Group, Inc.",0,0,False,False
+2026-12-28,POST,434,False,7.2,EVITARE,False,74.41,152.65,51.25,Bassa,Consumer Defensive,-0.264,36.6,RISK-ON,"Post Holdings, Inc.",1,0,False,False
+2026-12-28,DKS,435,False,6.0,EVITARE,False,125.57,166.87,24.75,Bassa,Consumer Cyclical,-0.259,47.6,RISK-ON,Dick's Sporting Goods Inc,1,0,False,False
+2026-12-28,BRKR,436,False,4.3,EVITARE,False,57.8,43.62,-32.49,Bassa,Healthcare,-0.135,16.1,RISK-ON,Bruker Corporation,0,0,False,False
+2026-12-28,ORA,437,False,4.2,EVITARE,False,86.04,41.8,-105.83,Bassa,Utilities,-0.054,41.1,RISK-ON,"Ormat Technologies, Inc.",1,0,False,False
+2026-12-28,BURL,438,False,3.4,EVITARE,False,221.57,220.42,-0.52,Media,Consumer Cyclical,-0.233,41.4,RISK-ON,"Burlington Stores, Inc.",1,0,False,True
+2026-12-28,RKT,439,False,2.8,EVITARE,False,15.63,7.79,-100.65,Bassa,Financial Services,-0.251,35.8,RISK-ON,"Rocket Companies, Inc.",1,0,False,True
+2026-12-28,IFF,440,False,2.2,EVITARE,False,78.64,50.14,-56.83,Bassa,Basic Materials,-0.207,17.0,RISK-ON,International Flavors & Fragran,1,0,False,False
